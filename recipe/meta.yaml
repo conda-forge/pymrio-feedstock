@@ -1,5 +1,5 @@
 {% set name = "pymrio" %}
-{% set version = "0.7.0" %}
+{% set version = "0.8.0" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pymrio-{{ version }}.tar.gz
-  sha256: 470e6e7b1e310e78fc8a25748a2e3bb264f22ad1f85fb52b2d6c70b022c7c833
+  sha256: ad1cdfb17de7788a2746b15bc71855431b58ff000c27ef6dbb5914801906e288
 
 build:
   number: 0
@@ -25,11 +25,11 @@ requirements:
   run:
     - python >={{ python_min }}.*
     - pyarrow >=11.0
-    - pandas >=2.1
+    - pandas >=2.2
     - numpy >=1.20
     - matplotlib-base >=2.0.0
     - requests >=2.18
-    - xlrd >1.1.0
+    - python-calamine >=0.1.7
     - openpyxl >=3.1.5
     - docutils >=0.14
     - faker >=18.4.0
@@ -57,7 +57,7 @@ about:
     high-level abstraction layer for global EE MRIO databases in order to 
     simplify common EE MRIO data tasks. Pymrio includes automatic download 
     functions and parsers for available EE MRIO databases like EXIOBASE, WIOD 
-    and EORA26. It automatically checks parsed EE MRIOs for missing data 
+    and OECD. It automatically checks parsed EE MRIOs for missing data 
     necessary for calculating standard EE MRIO accounts (such as footprint, 
     territorial, impacts embodied in trade) and calculates all missing tables. 
     Various data report and visualization methods help to explore the dataset 
